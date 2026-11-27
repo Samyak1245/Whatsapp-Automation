@@ -70,6 +70,7 @@ Use the following format:
 ```json
 {
     "contacts": {
+        "Sharwari": "+91XXXXXXXXXX",
         "Shamik": "+91XXXXXXXXXX",
         "Shlok": "+91XXXXXXXXXX"
     },
