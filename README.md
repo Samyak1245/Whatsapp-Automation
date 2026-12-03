@@ -103,7 +103,7 @@ python main.py
 
 **2. Select the recipient type**
 
-- Contact
+- Contacts
 - WhatsApp Group
 - Enter phone number directly
 
